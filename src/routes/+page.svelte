@@ -402,6 +402,16 @@
         <PixelIcon name={isDark ? "sun" : "moon"} size={12} />
         <span class="hidden sm:inline">{isDark ? "Light" : "Dark"}</span>
       </button>
+
+      <a
+        title="View on GitHub"
+        href="https://github.com/PXR05/dataplate"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="ui-btn px-2 h-7.5 font-pixel text-xs inline-flex items-center gap-1.5"
+      >
+        <PixelIcon name="github" size={14} />
+      </a>
     </div>
   </header>
 

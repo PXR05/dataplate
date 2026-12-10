@@ -11,6 +11,7 @@
 	import sunSvg from 'pixelarticons/svg/sun.svg?raw';
 	import trashSvg from 'pixelarticons/svg/trash.svg?raw';
 	import uploadSvg from 'pixelarticons/svg/upload.svg?raw';
+	import githubSvg from 'pixelarticons/svg/github.svg?raw';
 
 	export type IconName =
 		| 'upload'
@@ -24,7 +25,8 @@
 		| 'right'
 		| 'camera'
 		| 'sun'
-		| 'moon';
+		| 'moon'
+		| 'github';
 
 	const ICONS: Record<IconName, string> = {
 		upload: uploadSvg,
@@ -38,7 +40,8 @@
 		right: chevronRightSvg,
 		camera: cameraSvg,
 		sun: sunSvg,
-		moon: moonSvg
+		moon: moonSvg,
+		github: githubSvg
 	};
 
 	let { name, size = 16, class: className = '' }: { name: IconName; size?: number; class?: string } =
